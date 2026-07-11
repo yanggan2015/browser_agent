@@ -1,0 +1,16 @@
+{
+  "default_url": "https://chat.deepseek.com",
+  "default_mode": "powershell",
+  "ssh_target": "",
+  "auto_scroll": true,
+  "font_size": 12,
+  "split_ratio": 60,
+  "poll_interval_ms": 3000,
+  "chat_input_selector": "textarea, [contenteditable='true']",
+  "reply_selectors": [
+    ".assistant-message",
+    ".message-content",
+    "div[data-testid*='message']",
+    "[data-role='assistant']"
+  ]
+}

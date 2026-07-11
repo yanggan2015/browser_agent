@@ -1,0 +1,107 @@
+/* 可控浏览器 - 样式表 */
+
+/* 全局 */
+QMainWindow {
+    background-color: #1e1e1e;
+}
+
+/* 菜单栏与工具栏 */
+QMenuBar {
+    background-color: #2d2d2d;
+    color: #cccccc;
+    border-bottom: 1px solid #3c3c3c;
+    padding: 2px;
+}
+
+QMenuBar::item:selected {
+    background-color: #094771;
+}
+
+QToolBar {
+    background-color: #2d2d2d;
+    border-bottom: 1px solid #3c3c3c;
+    spacing: 6px;
+    padding: 2px 4px;
+}
+
+QToolButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    color: #cccccc;
+    padding: 4px 10px;
+    font-size: 12px;
+}
+
+QToolButton:hover {
+    background-color: #3c3c3c;
+    border-color: #555555;
+}
+
+QToolButton:pressed {
+    background-color: #094771;
+}
+
+QToolButton:checked {
+    background-color: #0e639c;
+    color: white;
+}
+
+/* 状态栏 */
+QStatusBar {
+    background-color: #007acc;
+    color: white;
+    font-size: 12px;
+    padding: 2px 8px;
+}
+
+QStatusBar::item {
+    border: none;
+}
+
+/* 分割器 */
+QSplitter::handle {
+    background-color: #3c3c3c;
+    width: 3px;
+}
+
+/* 滚动条 */
+QScrollBar:vertical {
+    background: #1e1e1e;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #424242;
+    min-height: 30px;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #555555;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}
+
+QScrollBar:horizontal {
+    background: #1e1e1e;
+    height: 10px;
+}
+
+QScrollBar::handle:horizontal {
+    background: #424242;
+    min-width: 30px;
+    border-radius: 5px;
+}
+
+/* 浏览器面板标题 */
+#browserTitle, #terminalTitle {
+    background-color: #2d2d2d;
+    color: #cccccc;
+    border-bottom: 1px solid #3c3c3c;
+    padding: 4px 8px;
+    font-weight: bold;
+}
